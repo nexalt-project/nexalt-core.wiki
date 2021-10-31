@@ -1,4 +1,4 @@
-# We are nexalt currency that helps in your growth
+# We are nexalt that helps in your growth
 
 We believe in sharing and spreading benefits to a broader community and to achieve this goal we focus on mass marketing. Up to now, mass marketing plans have proved good for large-scale organizations but not suitable for small to medium businesses. We reveal the combo power of cryptocurrency and mass marketing and exhibit it in MLC coin -XLT. It is the time to focus on developing unique and productive combos for the best use of tech and innovation. In this marketing era, the combination of blockchain technology and mass marketing sprouts out lots of opportunities for everyone who wants to be a part of this revolution.
 
